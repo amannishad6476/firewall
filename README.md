@@ -213,7 +213,6 @@ Blocked Actions Count:        23
 Human Approval Requests:      3
 =================================================================
 35 passed in 0.91s
-```
 *(Notice: Metrics reflect the local simulated test battery designed to validate detection engines, risk scoring, and taint boundaries, clearly distinguished from third-party benchmarks).*
 
 ---
