@@ -136,7 +136,7 @@ ai-agent-firewall/
 
 ---
 
-## 🚀 Quickstart & Execution
+##  Quickstart & Execution
 
 ### 🪟 Windows One-Click Launch (Recommended for Windows)
 
