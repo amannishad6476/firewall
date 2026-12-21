@@ -45,7 +45,6 @@ An enterprise-grade, fail-closed cybersecurity platform designed to protect auto
 
 ## 🏗️ System Architecture
 
-```
 USER
   │
   ▼
